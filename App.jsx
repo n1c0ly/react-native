@@ -12,7 +12,7 @@ export default function App() {
       <Text>
         <Image source={{uri: 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png'}}/>
 
-        Não sei o que colocar aqui 
+        
       </Text>
     </View>
   );
